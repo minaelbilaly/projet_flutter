@@ -5,7 +5,7 @@
 **Filière :** 2ACINFO  
 **Établissement :** Université Mundiapolis  
 **Enseignant :** Pr. Ayad  
-**Travail réalisé par :** NOM1 et NOM2  
+**Travail réalisé par :Mina ELBILALY , Siham LOUKCH 
 **Année universitaire :** 2026–2027
 
 ---
@@ -105,7 +105,8 @@ Dans cette partie, l'écran présente :
 
 **Capture d'écran – Partie Icon**
 
-![Écran Icon](screenshots/02_icon_page.png)
+<img width="1365" height="526" alt="image" src="https://github.com/user-attachments/assets/7f640f85-685f-414c-933f-6d7a5afda555" />
+
 
 *Ajouter ici la capture réelle de l'écran Icon, prise depuis l'application en cours d'exécution.*
 
@@ -130,7 +131,8 @@ Dans cette partie, l'écran présente :
 
 **Capture d'écran – Partie CircleAvatar**
 
-![Écran CircleAvatar](screenshots/03_avatar_page.png)
+<img width="1356" height="630" alt="image" src="https://github.com/user-attachments/assets/074a3f54-e966-41f7-8577-3823bc082cd9" />
+
 
 *Ajouter ici la capture réelle de l'écran CircleAvatar.*
 
@@ -155,7 +157,8 @@ Dans cette partie, l'écran présente :
 
 **Capture d'écran – Partie Card**
 
-![Écran Card](screenshots/04_card_page.png)
+<img width="1365" height="680" alt="image" src="https://github.com/user-attachments/assets/a4c699ad-9b77-48ca-a024-f29e95db12cb" />
+
 
 *Ajouter ici la capture réelle de l'écran Card.*
 
@@ -180,7 +183,8 @@ Dans cette partie, l'écran Paramètres présente :
 
 **Capture d'écran – Partie ListTile**
 
-![Écran ListTile](screenshots/05_listtile_page.png)
+<img width="1365" height="523" alt="image" src="https://github.com/user-attachments/assets/0efa77e6-567e-46ac-8110-e36ed2ff9401" />
+
 
 *Ajouter ici la capture réelle de l'écran Paramètres.*
 
@@ -205,42 +209,22 @@ Le mini-projet comprend :
 
 **Capture d'écran – Liste des contacts**
 
-![Annuaire des étudiants](screenshots/06_contacts_page.png)
+<img width="1365" height="633" alt="image" src="https://github.com/user-attachments/assets/a2dccbb8-e616-4b59-9b28-3da5a7e1d765" />
+
 
 *Ajouter ici la capture réelle de la liste des étudiants.*
 
 **Capture d'écran – Détail d'un étudiant**
 
-![Détail étudiant](screenshots/07_detail_page.png)
+<img width="924" height="531" alt="image" src="https://github.com/user-attachments/assets/4d878308-bc44-4f45-99ae-511c1d1b656b" />
+
+
 
 *Ajouter ici la capture réelle de la page de détail d'un étudiant.*
 
-### Fonctionnalités bonus
 
-Les fonctionnalités bonus prévues dans le TP sont :
 
-- recherche d'un étudiant par son nom ;
-- suppression d'un étudiant par glissement avec `Dismissible` ;
-- regroupement des étudiants par première lettre du nom ;
-- prise en charge du thème sombre.
-
-**Capture d'écran – Recherche ou bonus**
-
-![Fonctionnalité bonus](screenshots/08_bonus.png)
-
-*Ajouter cette capture uniquement si la fonctionnalité bonus est réellement présente dans votre application.*
-
-## 6. Menu principal de l'application
-
-Le menu principal permet d'accéder aux différents écrans du TP. Chaque partie est séparée afin de faciliter la navigation et les tests.
-
-**Capture d'écran – Menu principal**
-
-![Menu principal](screenshots/01_menu.png)
-
-*Ajouter ici la capture réelle du menu principal.*
-
-## 7. Tests de l'application
+## 6. Tests de l'application
 
 Après le développement, nous devons vérifier les points suivants :
 
