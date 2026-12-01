@@ -1,0 +1,12 @@
+{
+  "name": "TP Widgets 2ACINFO",
+  "short_name": "TP Widgets",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#3F51B5",
+  "theme_color": "#3F51B5",
+  "description": "TP Flutter - Icon, Card, ListTile, CircleAvatar",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
